@@ -1,0 +1,3 @@
+body{background:#f4f6fb}.hero{background:linear-gradient(135deg,#0d6efd,#6610f2);color:#fff;padding:70px 0}
+.job-card{transition:.15s;border:0;box-shadow:0 1px 4px #0001}.job-card:hover{transform:translateY(-3px);box-shadow:0 6px 16px #0002}
+footer{background:#212529;color:#adb5bd}.step{font-size:2rem}
